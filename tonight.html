@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Tonight's Picture Show</title>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=VT323&family=Work+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link rel="icon" type="image/x-icon" href="logo/favicon.ico" />
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#4d1119;color:#f3ead9;font:16px/1.45 "Work Sans",system-ui,sans-serif}
+main{max-width:680px;margin:0 auto;padding:20px 14px 48px}
+h1,h2,h3{font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;line-height:1.15;margin:0}
+h1{font-size:2.4rem}h2{font-size:1.5rem;margin:26px 0 10px}h3{font-size:1.3rem;color:#6d1f2a}
+a{color:#f3ead9}
+.meta{font:1.2rem VT323,monospace;color:#d8c9ab}
+label{display:inline-flex;gap:8px;align-items:center;margin-top:10px}
+article{display:flex;gap:12px;background:#f3ead9;color:#2a2320;border-radius:6px;padding:12px;margin-bottom:12px}
+article.saved{outline:4px solid #2b6e6e}
+article img{width:80px;height:120px;object-fit:cover;border-radius:3px;flex:none}
+article>div{min-width:0}
+article p{margin:4px 0;font-size:.92rem}
+.flag{font:1.15rem VT323,monospace;color:#2b6e6e}
+.times{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.times a{font:1.3rem VT323,monospace;color:#6d1f2a;border:2px dashed #6d1f2a;border-radius:4px;padding:2px 9px;text-decoration:none}
+</style>
+</head>
+<body>
+<main>
+  <p class="meta"><a href="index.html">&larr; Our ticket stubs</a></p>
+  <h1>What can we see?</h1>
+  <p class="meta" id="updated"></p>
+  <label><input type="checkbox" id="all"> Show all times, including weekday afternoons and late shows</label>
+  <div id="list">Loading showtimes&hellip;</div>
+</main>
+<script src="config.public.js"></script>
+<script src="tonight.js"></script>
+</body>
+</html>
